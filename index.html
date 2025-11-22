@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>The History of Love Calculators – From Paper Games to Digital Apps</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #d81b60;
+            --primary-light: #f8bbd9;
+            --primary-dark: #880e4f;
+            --secondary: #8e24aa;
+            --secondary-light: #e1bee7;
+            --accent: #ff9800;
+            --text: #333;
+            --text-light: #666;
+            --background: #fce4ec;
+            --white: #ffffff;
+            --timeline-color: #f48fb1;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 1.5rem 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            color: var(--primary-light);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 1.5rem;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: var(--primary-light);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary-light);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(216, 27, 96, 0.85), rgba(142, 36, 170, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400"><rect width="1200" height="400" fill="%23d81b60"/><path d="M0,150 Q300,50 800,200 T1200,100 L1200,400 L0,400 Z" fill="%238e24aa" opacity="0.3"/></svg>');
+            background-size: cover;
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 3rem;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+        }
+
+        .btn:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .main-content {
+            display: flex;
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+
+        .content {
+            flex: 1;
+            background-color: var(--white);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .sidebar {
+            width: 300px;
+        }
+
+        .toc {
+            background-color: var(--white);
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 100px;
+        }
+
+        .toc h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--secondary);
+        }
+
+        .toc ul {
+            list-style: none;
+        }
+
+        .toc li {
+            margin-bottom: 0.8rem;
+        }
+
+        .toc a {
+            color: var(--text);
+            text-decoration: none;
+            transition: var(--transition);
+            display: block;
+            padding: 0.3rem 0;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+            padding-left: 0.5rem;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-top: 2.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Timeline Styles */
+        .timeline {
+            position: relative;
+            max-width: 100%;
+            margin: 3rem 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--timeline-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+            border-radius: 10px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background-color: var(--white);
+            border: 4px solid var(--primary);
+            border-radius: 50%;
+            top: 15px;
+            z-index: 1;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 50%;
+        }
+
+        .left::after {
+            right: -12px;
+        }
+
+        .right::after {
+            left: -12px;
+        }
+
+        .timeline-content {
+            padding: 20px;
+            background-color: var(--white);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            width: 0;
+            height: 0;
+            border-style: solid;
+        }
+
+        .left .timeline-content::before {
+            right: -15px;
+            border-width: 10px 0 10px 15px;
+            border-color: transparent transparent transparent var(--white);
+        }
+
+        .right .timeline-content::before {
+            left: -15px;
+            border-width: 10px 15px 10px 0;
+            border-color: transparent var(--white) transparent transparent;
+        }
+
+        .timeline-year {
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .timeline-year i {
+            margin-right: 8px;
+        }
+
+        /* Era Sections */
+        .era-section {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-left: 5px solid var(--secondary);
+        }
+
+        .era-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .era-title i {
+            font-size: 2rem;
+            margin-right: 1rem;
+            color: var(--primary);
+        }
+
+        .game-demo {
+            background-color: #fff8e1;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px dashed #ffd54f;
+            text-align: center;
+        }
+
+        .game-demo h4 {
+            color: #ff8f00;
+            margin-bottom: 1rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            box-shadow: var(--shadow);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .comparison-table tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .interactive-timeline {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .timeline-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-display {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 1.5rem;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: var(--shadow);
+        }
+
+        .era-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 3rem 0 1.5rem;
+            margin-top: 3rem;
+            border-radius: 30px 30px 0 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--primary-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0.8rem;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-light);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 1rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 900px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+            }
+            
+            .toc {
+                position: static;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item::after {
+                left: 18px;
+            }
+            
+            .left::after, .right::after {
+                left: 18px;
+            }
+            
+            .right {
+                left: 0;
+            }
+            
+            .left .timeline-content::before, .right .timeline-content::before {
+                left: -15px;
+                border-width: 10px 15px 10px 0;
+                border-color: transparent var(--white) transparent transparent;
+                right: auto;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav li {
+                margin: 0.5rem;
+            }
+            
+            .content {
+                padding: 2rem 1.5rem;
+            }
+            
+            .timeline-controls {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-heart"></i>
+                Love Calculator History
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                    <li><a href="#eras">Historical Eras</a></li>
+                    <li><a href="#future">Future</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>The History of Love Calculators</h1>
+            <p>From ancient paper games to modern digital apps - tracing the evolution of romantic divination</p>
+            <a href="https://magiclovecalculator.com/" class="btn">Love Calculator</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Article Content -->
+            <article class="content">
+                <section id="introduction">
+                    <h2>Introduction: The Enduring Quest to Measure Love</h2>
+                    <p>For centuries, humans have sought ways to predict, measure, and quantify romantic compatibility. What began as simple folk traditions and paper-based games has evolved into sophisticated digital applications, yet the fundamental desire remains unchanged: to find reassurance, validation, or simply a moment of fun in the mysterious realm of romance.</p>
+                    
+                    <p>The history of love calculators reflects broader technological and cultural shifts, from oral traditions to the digital age. Each era developed its own methods for romantic divination, using the tools and concepts available at the time while addressing timeless human needs for connection and understanding.</p>
+                    
+                    <div class="era-section">
+                        <div class="era-title">
+                            <i class="fas fa-history"></i>
+                            <h3>Why We Measure Love</h3>
+                        </div>
+                        <p>Throughout history, love calculation methods have served multiple purposes:</p>
+                        <ul>
+                            <li><strong>Entertainment:</strong> Providing amusement and social bonding</li>
+                            <li><strong>Reassurance:</strong> Offering validation for romantic feelings</li>
+                            <li><strong>Social Catalyst:</strong> Breaking the ice in awkward situations</li>
+                            <li><strong>Cultural Tradition:</strong> Preserving folk practices and superstitions</li>
+                            <li><strong>Self-Discovery:</strong> Exploring one's own feelings through external frameworks</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="timeline">
+                    <h2>Historical Timeline of Love Calculators</h2>
+                    <p>The evolution of love calculation methods spans centuries, with each era contributing unique approaches to this enduring human practice.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item left">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-seedling"></i> Ancient Times - 1800s</div>
+                                <h3>Folk Traditions & Superstitions</h3>
+                                <p>Early love divination relied on natural elements, superstitions, and folk wisdom. Methods included flower petal plucking ("he loves me, he loves me not"), apple peel divination, and seasonal rituals tied to agricultural cycles.</p>
+                                <p>These practices were often performed during specific times believed to have magical properties, such as Midsummer's Eve or Halloween.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item right">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-pencil-alt"></i> Early 20th Century</div>
+                                <h3>Paper Games & Fortune Telling</h3>
+                                <p>The rise of printed materials and literacy led to paper-based love calculators. These included:</p>
+                                <ul>
+                                    <li>Paper fortune tellers (cootie catchers)</li>
+                                    <li>Love-themed board games</li>
+                                    <li>Magazine quizzes and compatibility tests</li>
+                                    <li>Valentine's Day cards with romantic predictions</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item left">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-calculator"></i> 1970s-1980s</div>
+                                <h3>Early Electronic Calculators</h3>
+                                <p>The advent of consumer electronics brought the first dedicated love calculation devices. These included:</p>
+                                <ul>
+                                    <li>Simple electronic love meters</li>
+                                    <li>Calculator-based compatibility tests</li>
+                                    <li>Arcade-style love machines in public spaces</li>
+                                    <li>Early computer programs on mainframes</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item right">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-desktop"></i> 1990s</div>
+                                <h3>The Internet Revolution</h3>
+                                <p>The World Wide Web democratized love calculation, making it accessible to millions. Key developments included:</p>
+                                <ul>
+                                    <li>First websites with love calculators (1995-1997)</li>
+                                    <li>CGI scripts processing name inputs</li>
+                                    <li>Email-based love compatibility services</li>
+                                    <li>Early social elements through guestbooks and forums</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item left">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-mobile-alt"></i> 2000s</div>
+                                <h3>Mobile & Social Media Integration</h3>
+                                <p>The rise of mobile phones and social networks transformed love calculators into shareable social experiences:</p>
+                                <ul>
+                                    <li>SMS-based love calculation services</li>
+                                    <li>Facebook apps and social media integration</li>
+                                    <li>Mobile apps with enhanced graphics</li>
+                                    <li>Viral sharing of results</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item right">
+                            <div class="timeline-content">
+                                <div class="timeline-year"><i class="fas fa-robot"></i> 2010s-Present</div>
+                                <h3>AI & Personalization Era</h3>
+                                <p>Modern love calculators leverage advanced technologies for more personalized experiences:</p>
+                                <ul>
+                                    <li>Machine learning algorithms</li>
+                                    <li>Integration with dating apps</li>
+                                    <li>Personality-based matching</li>
+                                    <li>Augmented reality features</li>
+                                    <li>Blockchain for "immutable" love records</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="eras">
+                    <h2>Detailed Historical Eras</h2>
+                    
+                    <div class="era-section">
+                        <div class="era-title">
+                            <i class="fas fa-feather-alt"></i>
+                            <h3>Pre-20th Century: Folk Traditions</h3>
+                        </div>
+                        <p>Before mass media and technology, love divination was deeply connected to nature, seasons, and community traditions. These methods varied by culture but shared common themes of using everyday objects to reveal romantic fortunes.</p>
+                        
+                        <div class="game-demo">
+                            <h4>Try a Traditional Method: Flower Petal Divination</h4>
+                            <p>Take a flower with multiple petals. As you pluck each petal, alternate between "He/She loves me" and "He/She loves me not." The last petal determines the answer.</p>
+                            <button class="btn" id="flowerDemo">Try Digital Version</button>
+                            <p id="flowerResult" style="margin-top: 1rem; display: none;"></p>
+                        </div>
+                        
+                        <p>Other common folk methods included:</p>
+                        <ul>
+                            <li><strong>Apple Peel Divination:</strong> Peel an apple in one continuous strip and throw it over your shoulder - the shape it forms reveals the initial of your future partner</li>
+                            <li><strong>Daisy Chains:</strong> Making chains from daisies while thinking of a loved one was believed to make them think of you</li>
+                            <li><strong>Midsummer's Eve Rituals:</strong> Various European traditions involved specific rituals performed on the summer solstice to reveal future partners</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="era-section">
+                        <div class="era-title">
+                            <i class="fas fa-newspaper"></i>
+                            <h3>Paper Era: 1900-1970</h3>
+                        </div>
+                        <p>The 20th century saw the rise of mass-produced paper games and publications focused on romance and compatibility. This era made love calculation more accessible and standardized.</p>
+                        <a href="https://muntahaseo.github.io/love-test/" class="btn">Calculator for love test</a>
+                        
+                        <div class="comparison-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Paper Method</th>
+                                        <th>Time Period</th>
+                                        <th>Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Fortune Tellers</td>
+                                        <td>1920s-present</td>
+                                        <td>Origami-style paper games with hidden messages</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Magazine Quizzes</td>
+                                        <td>1950s-1980s</td>
+                                        <td>Compatibility tests in teen and women's magazines</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Love Board Games</td>
+                                        <td>1960s-1970s</td>
+                                        <td>Commercial games like "Mystic Date" and "Dream Date"</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Valentine Predictions</td>
+                                        <td>1900s-present</td>
+                                        <td>Cards with romantic fortunes and compatibility notes</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <p>Paper-based love calculators were particularly popular among teenagers and young adults, often serving as icebreakers at social gatherings. They reflected the romantic ideals and gender roles of their respective decades.</p>
+                    </div>
+                    
+                    <div class="interactive-timeline">
+                        <h3>Explore Love Calculator Evolution</h3>
+                        <p>Select an era to learn about its key developments:</p>
+                        
+                        <div class="timeline-controls">
+                            <button class="btn era-btn" data-era="folk">Folk Era</button>
+                            <button class="btn era-btn" data-era="paper">Paper Era</button>
+                            <button class="btn era-btn" data-era="electronic">Electronic Era</button>
+                            <button class="btn era-btn" data-era="internet">Internet Era</button>
+                            <button class="btn era-btn" data-era="modern">Modern Era</button>
+                        </div>
+                        
+                        <div class="timeline-display" id="eraDisplay">
+                            <div class="era-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Select an Era to Explore</h3>
+                            <p>Click the buttons above to learn about different periods in love calculator history</p>
+                        </div>
+                    </div>
+                    
+                    <div class="era-section">
+                        <div class="era-title">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Digital Revolution: 1990s-2000s</h3>
+                        </div>
+                        <p>The internet transformed love calculators from private amusements to globally accessible services. The first online love calculators appeared in the mid-1990s, often as simple CGI scripts that processed name inputs.</p>
+                        
+                        <p>Key developments during this period included:</p>
+                        <ul>
+                            <li><strong>1995-1997:</strong> First love calculator websites appear, using basic algorithms</li>
+                            <li><strong>1998-2000:</strong> Integration with early social features like guestbooks</li>
+                            <li><strong>2001-2004:</strong> Rise of Flash-based calculators with animations</li>
+                            <li><strong>2005-2008:</strong> Social media integration and viral sharing</li>
+                            <li><strong>2009-2012:</strong> Mobile app development begins</li>
+                        </ul>
+                        
+                        <p>The digital era made love calculators instantly accessible to anyone with internet connection, removing geographical and cultural barriers that had previously limited these practices to specific regions or communities.</p>
+                    </div>
+                </section>
+
+                <section id="future">
+                    <h2>The Future of Love Calculators</h2>
+                    <p>As technology continues to evolve, love calculators are likely to incorporate increasingly sophisticated features while maintaining their core appeal as lighthearted entertainment.</p>
+                    
+                    <div class="era-section">
+                        <div class="era-title">
+                            <i class="fas fa-crystal-ball"></i>
+                            <h3>Emerging Trends & Predictions</h3>
+                        </div>
+                        <p>Future developments in love calculation may include:</p>
+                        <ul>
+                            <li><strong>AI-Powered Analysis:</strong> Machine learning algorithms that consider multiple data points beyond names</li>
+                            <li><strong>Biometric Integration:</strong> Using heart rate, skin response, or brain activity in compatibility assessment</li>
+                            <li><strong>Virtual Reality:</strong> Immersive experiences for testing romantic chemistry</li>
+                            <li><strong>Blockchain Verification:</strong> Creating permanent, verifiable records of compatibility scores</li>
+                            <li><strong>Cross-Platform Integration:</strong> Seamless connection with dating apps and social networks</li>
+                        </ul>
+                        
+                        <p>Despite technological advances, the fundamental appeal of love calculators is likely to remain unchanged. They will continue to serve as tools for entertainment, social connection, and lighthearted exploration of romance - blending ancient human desires with cutting-edge technology.</p>
+                    </div>
+                    
+                    <h3>Cultural Impact & Legacy</h3>
+                    <p>The history of love calculators reveals much about changing attitudes toward romance, technology, and entertainment. These tools have:</p>
+                    <ul>
+                        <li>Reflected evolving gender roles and relationship norms</li>
+                        <li>Adapted to new technologies while preserving core concepts</li>
+                        <li>Provided consistent entertainment across generations</li>
+                        <li>Served as cultural touchstones for different eras</li>
+                        <li>Demonstrated the universal human desire to understand and predict romance</li>
+                    </ul>
+                    
+                    <p>From flower petals to AI algorithms, the enduring popularity of love calculators speaks to timeless human needs for connection, validation, and a touch of magic in matters of the heart.</p>
+                </section>
+            </article>
+
+            <!-- Sidebar with Table of Contents -->
+            <aside class="sidebar">
+                <div class="toc">
+                    <h3>Table of Contents</h3>
+                    <ul>
+                        <li><a href="#introduction">Introduction</a></li>
+                        <li><a href="#timeline">Historical Timeline</a></li>
+                        <li><a href="#eras">Historical Eras</a></li>
+                        <li><a href="#future">Future Developments</a></li>
+                    </ul>
+                </div>
+                
+                <div class="toc" style="margin-top: 2rem;">
+                    <h3>Key Eras</h3>
+                    <ul>
+                        <li>Folk Traditions (Pre-1900s)</li>
+                        <li>Paper Games (1900-1970)</li>
+                        <li>Electronic Era (1970s-1980s)</li>
+                        <li>Internet Revolution (1990s)</li>
+                        <li>Mobile & Social (2000s)</li>
+                        <li>AI & Personalization (2010s+)</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About This History</h3>
+                <p>Exploring the fascinating evolution of love calculators from ancient traditions to modern apps.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#introduction">Introduction</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#eras">Historical Eras</a>
+                <a href="#future">Future</a>
+            </div>
+            <div class="footer-section">
+                <h3>Research Sources</h3>
+                <p>This article draws from historical records, cultural studies, and technological histories of entertainment and romance.</p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2023 History of Love Calculators. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Flower Petal Demo
+        document.getElementById('flowerDemo').addEventListener('click', function() {
+            const phrases = ["loves me", "loves me not"];
+            let result = "";
+            const petalCount = Math.floor(Math.random() * 10) + 5; // 5-14 petals
+            
+            for (let i = 0; i < petalCount; i++) {
+                result += `Petal ${i+1}: He/She ${phrases[i % 2]}<br>`;
+            }
+            
+            const finalResult = petalCount % 2 === 0 ? "loves me not" : "loves me";
+            result += `<strong>Final result: He/She ${finalResult}!</strong>`;
+            
+            document.getElementById('flowerResult').innerHTML = result;
+            document.getElementById('flowerResult').style.display = 'block';
+        });
+        
+        // Interactive Timeline
+        const eraData = {
+            folk: {
+                icon: "fas fa-feather-alt",
+                title: "Folk Traditions Era",
+                content: "Before the 20th century, love divination was based on nature, superstition, and community traditions. Methods included flower petal plucking, apple peel divination, and seasonal rituals performed during times believed to have magical properties."
+            },
+            paper: {
+                icon: "fas fa-newspaper",
+                title: "Paper Games Era",
+                content: "The 1900s saw the rise of mass-produced paper love calculators including fortune tellers, magazine quizzes, and board games. These made romantic divination accessible to wider audiences and reflected the social norms of their respective decades."
+            },
+            electronic: {
+                icon: "fas fa-calculator",
+                title: "Electronic Era",
+                content: "The 1970s-1980s introduced electronic love meters and calculator-based compatibility tests. These devices brought a technological novelty to love calculation while maintaining the entertainment value of earlier methods."
+            },
+            internet: {
+                icon: "fas fa-desktop",
+                title: "Internet Revolution",
+                content: "The 1990s transformed love calculators with the advent of the World Wide Web. CGI scripts processed name inputs on websites, making love calculation globally accessible and introducing social elements through guestbooks and forums."
+            },
+            modern: {
+                icon: "fas fa-robot",
+                title: "Modern AI Era",
+                content: "Today's love calculators use machine learning, integrate with dating apps, and offer personalized experiences. Despite technological advances, they maintain their core appeal as lighthearted entertainment while incorporating sophisticated algorithms."
+            }
+        };
+        
+        document.querySelectorAll('.era-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const era = this.getAttribute('data-era');
+                const eraInfo = eraData[era];
+                
+                const display = document.getElementById('eraDisplay');
+                display.innerHTML = `
+                    <div class="era-icon">
+                        <i class="${eraInfo.icon}"></i>
+                    </div>
+                    <h3>${eraInfo.title}</h3>
+                    <p>${eraInfo.content}</p>
+                `;
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Sticky header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if(window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(136, 14, 79, 0.95)';
+            } else {
+                header.style.backgroundColor = '';
+            }
+        });
+    </script>
+</body>
+</html>
